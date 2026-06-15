@@ -4,8 +4,6 @@ import dotenv from "dotenv";
 
 import connectDB from "./config/db.js";
 
-console.log("connectDB =", connectDB);
-
 dotenv.config();
 
 connectDB();
